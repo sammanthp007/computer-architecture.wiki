@@ -19,7 +19,12 @@ Options:
                         CPU Model. 1 - TimingSimpleCPU or 2 - MinorCPU
 ```
 
-The first option is:
+## Number 2:
 ```
 $ build/X86/gem5.opt configs/tutorial/simple.py --cpu_model=2
+```
+
+## Number 3:
+```
+build/X86/gem5.opt configs/tutorial/simple.py --cpu_model=1 --use_cache=1 --l1i_size=32kB --l1i_assoc=1 --l1d_size=64kB --l1d_assoc=1 --l2_size=4MB --l2_assoc=8
 ```
